@@ -1,0 +1,32 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "motu-avb",
+	"name": "motu-avb",
+	"shortname": "motu",
+	"description": "Controls the mixer of MOTU AVB audio interfaces",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-motu-avb.git",
+	"bugs": "https://github.com/bitfocus/companion-module-motu-avb/issues",
+	"maintainers": [
+		{
+			"name": "Per Røine",
+			"email": "per.roine@gmail.com"
+		},
+		{
+			"name": "Joseph Adams",
+			"email": "josephdadams@gmail.com"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "MOTU",
+	"products": ["AVB"],
+	"keywords": ["Audio", "Mixer", "OSC"]
+}
